@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+	<style name="Maui.MainTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+		<item name="colorPrimary">#16845B</item>
+		<item name="colorAccent">#16845B</item>
+		<item name="android:windowLightStatusBar">true</item>
+	</style>
+
+	<style name="Maui.SplashTheme" parent="Maui.MainTheme" />
+</resources>
